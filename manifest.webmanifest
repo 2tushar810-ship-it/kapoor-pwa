@@ -1,0 +1,15 @@
+{
+  "name": "Kapoor Lehenga & Saree",
+  "short_name": "Kapoor",
+  "description": "Kapoor Lehenga & Saree customer registration and exclusive offers.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#1f0f0a",
+  "theme_color": "#4b1815",
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

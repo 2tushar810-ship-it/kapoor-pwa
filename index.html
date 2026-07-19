@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1f0f0a">
+  <meta name="description" content="Kapoor Lehenga & Saree customer registration and exclusive offers.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+  <title>Kapoor Lehenga & Saree</title>
+</head>
+<body>
+  <main class="app-shell">
+    <section class="hero" aria-label="Kapoor Lehenga and Saree">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Since 1970</p>
+        <h1>Welcome to Kapoor</h1>
+        <p>Register to receive exclusive collection updates and store offers.</p>
+        <button class="primary-btn" id="openForm" type="button">Register Now</button>
+        <button class="install-btn hidden" id="installApp" type="button">Install App</button>
+      </div>
+    </section>
+
+    <section class="offer-section" aria-label="Latest promotion">
+      <p class="section-kicker">Exclusive for you</p>
+      <h2>Discover our latest collection</h2>
+      <img src="assets/promo-banner.webp" alt="Kapoor Lehenga and Saree promotional collection" width="1080" height="1440">
+      <button class="secondary-btn" id="openForm2" type="button">Join Kapoor Privilege</button>
+    </section>
+  </main>
+
+  <dialog id="registrationDialog" aria-labelledby="formTitle">
+    <form id="registrationForm" method="dialog">
+      <button class="close-btn" id="closeForm" type="button" aria-label="Close registration form">&times;</button>
+      <img class="form-logo" src="assets/logo.svg" alt="Kapoor Lehenga and Saree logo">
+      <p class="section-kicker">Kapoor Privilege</p>
+      <h2 id="formTitle">Customer Registration</h2>
+      <p class="form-intro">Fill in your details to receive updates on new arrivals and exclusive offers.</p>
+
+      <div class="field-grid">
+        <label class="full">Full Name <span>*</span>
+          <input name="fullName" autocomplete="name" required maxlength="80" placeholder="Enter your full name">
+        </label>
+        <label>Mobile Number <span>*</span>
+          <input name="mobile" autocomplete="tel" inputmode="numeric" required pattern="[6-9][0-9]{9}" maxlength="10" placeholder="10-digit mobile number">
+        </label>
+        <label>Email
+          <input name="email" type="email" autocomplete="email" maxlength="120" placeholder="name@example.com">
+        </label>
+        <label>City <span>*</span>
+          <input name="city" autocomplete="address-level2" required maxlength="60" placeholder="Your city">
+        </label>
+        <label>Date of Birth
+          <input name="dateOfBirth" type="date">
+        </label>
+        <label>Anniversary
+          <input name="anniversary" type="date">
+        </label>
+      </div>
+
+      <label class="consent-row">
+        <input name="consent" type="checkbox" required>
+        <span>I agree to receive Kapoor Lehenga & Saree updates and offers.</span>
+      </label>
+      <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="primary-btn submit-btn" type="submit">Complete Registration</button>
+      <p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
+    </form>
+  </dialog>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
